@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 
 const connectDB = async() => {
 await mongoose.connect(
-    "mongodb+srv://nidhipatwa136:Password@namastenode.bodnkui.mongodb.net/devTinder"
+    "mongodb+srv://xyz.com"
 )}
 
 // connectDB().then(()=> {
